@@ -1,0 +1,10 @@
+{
+  "name": "Zona Kerja DPUPR",
+  "description": "Sistem Informasi Absensi Presisi Geolocation Dinas Pekerjaan Umum dan Penataan Ruang (DPUPR) Kabupaten Nagekeo.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
